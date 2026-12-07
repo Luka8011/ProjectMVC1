@@ -1,6 +1,6 @@
 [README.md](https://github.com/user-attachments/files/35976244/README.md)
 [README.md](https://github.com/user-attachments/files/35975787/README.md)
-# MediCare C4 მოდელი
+# MediCare Hospital Management system C4 მოდელი
 
 ASP.NET Core MVC აპლიკაცია, განთავსებული DigitalOcean Droplet-ზე.
 
